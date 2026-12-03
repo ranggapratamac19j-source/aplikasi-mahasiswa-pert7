@@ -1,0 +1,7 @@
+/target/
+nbproject/private/
+*.class
+.ps_store
+*.logs
+
+
